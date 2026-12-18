@@ -1,6 +1,6 @@
 # ============================================================================
 # Clash Mi 每日自动提取节点订阅 (clash-mi-nodes.yaml)
-# 更新时间 (UTC): 2026-12-17T02:05:26.524Z
+# 更新时间 (UTC): 2026-12-18T01:16:51.263Z
 # 提取结果: 12 个去重节点 (来自 32/32 个可用源)
 # 说明: 可直接作为独立订阅导入 Clash Mi，也可叠加本仓库 override/clash-mi-override.js 覆写使用
 # ============================================================================
@@ -25,6 +25,17 @@ proxies:
   - name: "🌐 自动节点 IPv4 Hy1-02 (137.175.82.41)"
     type: "hysteria"
     server: "137.175.82.41"
+    port: 20022
+    auth-str: "dongtaiwang.com"
+    protocol: "udp"
+    up: "11 Mbps"
+    down: "55 Mbps"
+    sni: "bing.com"
+    skip-cert-verify: true
+    alpn: ["h3"]
+  - name: "🌐 自动节点 IPv4 Hy1-03 (137.175.82.42)"
+    type: "hysteria"
+    server: "137.175.82.42"
     port: 25671
     auth-str: "dongtaiwang.com"
     protocol: "udp"
@@ -33,9 +44,9 @@ proxies:
     sni: "bing.com"
     skip-cert-verify: true
     alpn: ["h3"]
-  - name: "🌐 自动节点 IPv4 Hy1-03 (137.175.82.41)"
+  - name: "🌐 自动节点 IPv4 Hy1-04 (137.175.82.43)"
     type: "hysteria"
-    server: "137.175.82.41"
+    server: "137.175.82.43"
     port: 25672
     auth-str: "dongtaiwang.com"
     protocol: "udp"
@@ -44,21 +55,10 @@ proxies:
     sni: "bing.com"
     skip-cert-verify: true
     alpn: ["h3"]
-  - name: "🌐 自动节点 IPv4 Hy1-04 (137.175.82.41)"
+  - name: "🌐 自动节点 IPv4 Hy1-05 (137.175.82.44)"
     type: "hysteria"
-    server: "137.175.82.41"
+    server: "137.175.82.44"
     port: 25673
-    auth-str: "dongtaiwang.com"
-    protocol: "udp"
-    up: "11 Mbps"
-    down: "55 Mbps"
-    sni: "bing.com"
-    skip-cert-verify: true
-    alpn: ["h3"]
-  - name: "🌐 自动节点 IPv4 Hy1-05 (137.175.82.41)"
-    type: "hysteria"
-    server: "137.175.82.41"
-    port: 20022
     auth-str: "dongtaiwang.com"
     protocol: "udp"
     up: "11 Mbps"
@@ -146,9 +146,9 @@ proxy-groups:
     proxies:
       - "🌐 自动节点 IPv4 Hy1-01 (137.175.82.41)"
       - "🌐 自动节点 IPv4 Hy1-02 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-03 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-04 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-05 (137.175.82.41)"
+      - "🌐 自动节点 IPv4 Hy1-03 (137.175.82.42)"
+      - "🌐 自动节点 IPv4 Hy1-04 (137.175.82.43)"
+      - "🌐 自动节点 IPv4 Hy1-05 (137.175.82.44)"
       - "🌐 自动节点 IPv4 Mieru-06 (198.200.57.141)"
       - "🇫🇷 法国 IPv4 Hy1-07 (62.210.70.191)"
       - "🇫🇷 法国 IPv6 Hy2-08 (::3)"
@@ -163,9 +163,9 @@ proxy-groups:
       - "🚨 故障转移"
       - "🌐 自动节点 IPv4 Hy1-01 (137.175.82.41)"
       - "🌐 自动节点 IPv4 Hy1-02 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-03 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-04 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-05 (137.175.82.41)"
+      - "🌐 自动节点 IPv4 Hy1-03 (137.175.82.42)"
+      - "🌐 自动节点 IPv4 Hy1-04 (137.175.82.43)"
+      - "🌐 自动节点 IPv4 Hy1-05 (137.175.82.44)"
       - "🌐 自动节点 IPv4 Mieru-06 (198.200.57.141)"
       - "🇫🇷 法国 IPv4 Hy1-07 (62.210.70.191)"
       - "🇫🇷 法国 IPv6 Hy2-08 (::3)"
@@ -181,9 +181,9 @@ proxy-groups:
     proxies:
       - "🌐 自动节点 IPv4 Hy1-01 (137.175.82.41)"
       - "🌐 自动节点 IPv4 Hy1-02 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-03 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-04 (137.175.82.41)"
-      - "🌐 自动节点 IPv4 Hy1-05 (137.175.82.41)"
+      - "🌐 自动节点 IPv4 Hy1-03 (137.175.82.42)"
+      - "🌐 自动节点 IPv4 Hy1-04 (137.175.82.43)"
+      - "🌐 自动节点 IPv4 Hy1-05 (137.175.82.44)"
       - "🌐 自动节点 IPv4 Mieru-06 (198.200.57.141)"
       - "🇫🇷 法国 IPv4 Hy1-07 (62.210.70.191)"
       - "🇫🇷 法国 IPv6 Hy2-08 (::3)"
